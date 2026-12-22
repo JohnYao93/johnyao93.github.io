@@ -1,5 +1,5 @@
 /*
- * Coming Soon mode for the Flash ALOHA and SPAR pages.
+ * Coming Soon mode for the Flash ALOHA page.
  *
  *   COMING_SOON = true   -> homepage links point to /coming-soon/, and the
  *                           project pages redirect there.
